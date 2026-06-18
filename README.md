@@ -1,78 +1,54 @@
-# DuctQuote AI
+﻿# DuckQuote AI
 
-**Smart HVAC quoting for duct and sheet metal contractors.**
+DuckQuote AI is a Next.js quoting app checkout with package metadata, middleware, environment templates, and configuration files present, but no tracked App Router pages, components, or feature modules were included in the current repository snapshot.
 
-A premium SaaS web application for HVAC contractors, duct fabricators, and sheet metal workshops to create professional quotes, calculate material/labour/profit, manage customers, track jobs, and generate PDF quotes.
+## Current status
 
-## Features
+- Repository state: partial Next.js setup
+- Intended domain: quoting workflow application
+- Build status from this checkout: Not verified yet
+- Screenshot status: Screenshots not captured because no tracked app pages or UI source directories were present
 
-- Fast Quote Builder with live calculations
-- Rectangular duct & flat sheet material calculators
-- Professional PDF quote generator with company branding
-- Customer database with quote history
-- Job tracking (status, actual vs quoted cost)
-- Dashboard with KPI cards and revenue/profit charts
-- Reports with CSV export
-- Company settings (logo, defaults, terms, bank details)
-- AI Quote Assistant (Claude API, optional)
-- Supabase auth with protected routes
+## Verified files
 
-## Tech Stack
+- `package.json`
+- `next.config.ts`
+- `middleware.ts`
+- `eslint.config.mjs`
+- `components.json`
+- `.env.local.example`
 
-Next.js 15 · TypeScript · Tailwind CSS v4 · shadcn/ui · Recharts · Supabase · Claude AI
-
-## Quick Start
-
-### 1. Install dependencies
+## Setup
 
 ```bash
 npm install
+npm run build
+npm run start
 ```
 
-### 2. Configure environment
+The package metadata is intact, but runtime verification is Not verified yet because no tracked `app/`, `pages/`, or component source directories were present in the checkout.
 
-```bash
-cp .env.local.example .env.local
-# Edit .env.local with your Supabase credentials
-```
+## Environment
 
-### 3. Set up Supabase
+Use the provided placeholder file:
 
-1. Create a project at supabase.com
-2. Run `supabase/schema.sql` in the SQL Editor
-3. Copy your Project URL and Anon Key into `.env.local`
+- [`.env.local.example`](./.env.local.example)
 
-### 4. Run locally
+The tracked `.env.local` placeholder was removed during this cleanup so local secrets do not stay versioned.
 
-First, run the development server:
+## Known limitations
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- No tracked App Router or pages source was available
+- No real screenshots could be captured
+- Existing README previously described a broader app than the current tracked checkout can prove
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Roadmap
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Restore tracked app pages and feature source
+- Re-run build and route verification
+- Capture real interface screenshots after the runnable app is restored
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Repo docs
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [PROJECT_SUMMARY.md](./PROJECT_SUMMARY.md)
+- [REAL_STATS.md](./REAL_STATS.md)
