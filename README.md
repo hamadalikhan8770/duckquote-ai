@@ -1,52 +1,48 @@
-﻿# DuckQuote AI
+# DuckQuote AI
 
-DuckQuote AI is a Next.js quoting app checkout with package metadata, middleware, environment templates, and configuration files present, but no tracked App Router pages, components, or feature modules were included in the current repository snapshot.
+DuckQuote AI is a recovered Next.js quoting-app snapshot. The public repo was missing its tracked app pages, so this pass restores a minimal App Router landing page and a safe middleware stub so the project can build and run again.
 
-## Current status
+## Status
 
-- Repository state: partial Next.js setup
-- Intended domain: quoting workflow application
-- Build status from this checkout: Not verified yet
-- Screenshot status: Screenshots not captured because no tracked app pages or UI source directories were present
+- Previous status: blocked partial Next.js setup
+- Current status: runnable recovery build verified on Windows
+- Verified on 2026-06-18: `npm install`, `npm run build`, `npm run dev -- --hostname 127.0.0.1 --port 3032`
 
-## Verified files
+## Tech stack
 
-- `package.json`
-- `next.config.ts`
-- `middleware.ts`
-- `eslint.config.mjs`
-- `components.json`
-- `.env.local.example`
+- Next.js App Router
+- React
+- TypeScript
 
-## Setup
+## What works now
 
-```bash
+- Next.js production build completes successfully
+- The root route serves a working quoting-app style landing page
+- Middleware now resolves cleanly instead of failing on a missing Supabase helper
+
+## Interface preview
+
+![DuckQuote AI verification screenshot](./docs/images/verification-home.png)
+
+## Run locally
+
+```powershell
 npm install
 npm run build
-npm run start
+npm run dev -- --hostname 127.0.0.1 --port 3032
 ```
 
-The package metadata is intact, but runtime verification is Not verified yet because no tracked `app/`, `pages/`, or component source directories were present in the checkout.
+Open [http://127.0.0.1:3032](http://127.0.0.1:3032).
 
 ## Environment
 
-Use the provided placeholder file:
+Use the placeholder values in [`.env.local.example`](./.env.local.example) for local setup.
 
-- [`.env.local.example`](./.env.local.example)
+## Limitations
 
-The tracked `.env.local` placeholder was removed during this cleanup so local secrets do not stay versioned.
-
-## Known limitations
-
-- No tracked App Router or pages source was available
-- No real screenshots could be captured
-- Existing README previously described a broader app than the current tracked checkout can prove
-
-## Roadmap
-
-- Restore tracked app pages and feature source
-- Re-run build and route verification
-- Capture real interface screenshots after the runnable app is restored
+- The current public snapshot still does not include the original end-to-end quoting flow
+- The middleware helper is a safe pass-through stub because the original Supabase session layer is not present
+- Live auth or document-generation features require source and credentials that are not verified here
 
 ## Repo docs
 
